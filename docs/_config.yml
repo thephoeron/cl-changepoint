@@ -1,0 +1,5 @@
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+title: CL-CHANGEPOINT
+description: A planned portable library of change point detection for Common Lisp.
